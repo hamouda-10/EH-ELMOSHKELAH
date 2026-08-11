@@ -1,0 +1,28 @@
+{
+  "version": "1.0.0",
+  "collections": [
+    {
+      "name": "users",
+      "description": "User profiles",
+      "fields": [
+        { "name": "uid", "type": "string", "description": "Firebase Auth UID" },
+        { "name": "email", "type": "string" },
+        { "name": "displayName", "type": "string" },
+        { "name": "photoURL", "type": "string" },
+        { "name": "createdAt", "type": "timestamp" }
+      ]
+    },
+    {
+      "name": "sessions",
+      "description": "User troubleshooting sessions",
+      "fields": [
+        { "name": "userId", "type": "string" },
+        { "name": "title", "type": "string" },
+        { "name": "date", "type": "number" },
+        { "name": "category", "type": "string" },
+        { "name": "messages", "type": "array" },
+        { "name": "isFavorite", "type": "boolean" }
+      ]
+    }
+  ]
+}

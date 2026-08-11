@@ -1,0 +1,6 @@
+{
+  "name": "إيه المشكلة؟ (What's Wrong?)",
+  "description": "AI-powered troubleshooting assistant to help you find the cause and solution to your problems.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
